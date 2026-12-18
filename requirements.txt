@@ -29,7 +29,7 @@ lxml==6.0.2
 matplotlib==3.10.6
 matplotlib-inline==0.1.7
 nest-asyncio==1.6.0
-numpy==1.23.5
+numpy==1.26.4
 outcome==1.3.0.post0
 packaging==25.0
 pandas==2.3.2
